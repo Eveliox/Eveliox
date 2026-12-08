@@ -1,5 +1,4 @@
-<img width="1200" height="280" alt="banner" src="https://github.com/user-attachments/assets/5e74de0d-5950-4ebb-a4a9-c33ff18e6a48" />
-<div align="center"> <img src="./assets/banner.svg" alt="Evelio Eve Gonzalez: full-stack engineering, data, cloud and AI" width="100%" />
+
 I build software that takes manual work off people's plates.
 
 Show Image Show<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img">
