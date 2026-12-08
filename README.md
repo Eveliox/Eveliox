@@ -1,41 +1,143 @@
-# Hey, I'm Evelio!
+<div align="center"> <img src="./assets/banner.svg" alt="Evelio Eve Gonzalez: full-stack engineering, data, cloud and AI" width="100%" />
+I build software that takes manual work off people's plates.
 
-Full Stack Software Engineer focused on backend systems, cloud infrastructure, and scalable applications.
+Show Image Show Image Show Image
 
-## 🚀 What I'm Working On
-- AI-powered full-stack applications
-- Real-time data pipelines
-- Cloud & DevOps infrastructure
-- Backend architecture and APIs
+LinkedIn Email Portfolio Azul
 
+</div>
+👋 About Me
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Eveliox&theme=dark)](https://git.io/streak-stats)
+I'm a software engineer from Miami, now in Tallahassee for my M.S. in Information Technology at Florida State. I studied Computer Science at FIU (3.5 GPA, Cum Laude).
 
+I've worked on both sides of the house: writing the application and running the systems underneath it. That means React front ends and data pipelines, but also Active Directory, Google Workspace and phone systems.
 
-## 🧠 Currently Learning
-- AWS
-- Distributed systems
-- Data engineering
-- Security engineering
+🔭 Building: websites and custom AI agents at Azul
+🌱 Learning: AWS, distributed systems, data engineering and security engineering
+🎯 Looking for: Summer 2027 internships in software, cloud, data or IT
+🗣️ Languages: English and Spanish
+🛠️ Tech Stack
+<div align="center">
 
+Languages
 
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,powershell" alt="Python, JavaScript, TypeScript, Java, C, C++, PowerShell" />
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Eveliox&theme=react-dark)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+Frontend
 
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css" alt="React, Next.js, Vite, Tailwind CSS, HTML, CSS" />
 
-## 🛠️ Tech Stack
-Python • Java • JavaScript • React • Flask • FastAPI • PostgreSQL • Docker • Linux • GitHub Actions
+Backend & Data
 
+<img src="https://skillicons.dev/icons?i=nodejs,flask,fastapi,postgres,supabase" alt="Node.js, Flask, FastAPI, PostgreSQL, Supabase" />
 
-## 👨‍💻 My projects:
-https://web-portfolio-alpha-six.vercel.app/
+Cloud, DevOps & Hardware
 
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,githubactions,arduino,raspberrypi" alt="AWS, Docker, Linux, Nginx, Git, GitHub Actions, Arduino, Raspberry Pi" /> </div>
 
-## 📫 Connect With Me
-- GitHub: github.com/Eveliox
-- LinkedIn: [linkedin.com/in/eveliogonzalez](https://www.linkedin.com/in/evelio-gonzalez-77a3b5329/)
-- Email: eveliogonzalez9@icloud.com
-<!---
-Eveliox/Eveliox is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Also in the toolbox: Apache Airflow · Databricks · Splunk · Entra ID · Intune · SCCM · Wireshark · Nmap
+
+🚀 Featured Projects
+<details open> <summary><b>⚡ <a href="https://github.com/felipetrujilllo/Shellhacks-2026">Relay</a></b>: grid transmission planning, built at ShellHacks 2026</summary> <br>
+Maps planned power grid projects and flags the ones that should be coordinated
+Built for Sperry Tech's "Gridlock" challenge · Live demo
+
+FastAPI PostGIS React TypeScript MapLibre DigitalOcean
+
+</details> <details> <summary><b>🧬 <a href="https://github.com/Eveliox/Biomedical-RAG-System">Biomedical Literature RAG System</a></b>: ask research questions, get cited answers</summary> <br>
+Searches PubMed, indexes the papers and streams answers from a local LLM
+Links every claim to a numbered, clickable PubMed citation
+Reranks results and flags citation numbers that don't exist
+
+FastAPI Next.js TypeScript Chroma Ollama Docker
+
+</details> <details> <summary><b>📈 <a href="https://github.com/Eveliox/Real-time-market-data-ETL-pipeline">Market Data ETL Pipeline</a></b>: hourly market data, cleaned and stored</summary> <br>
+Pulls price and volume data from external APIs every hour
+Validates and transforms records before loading them into PostgreSQL
+Airflow handles retries, logging, quality checks and duplicate-safe updates
+
+Python Apache Airflow PostgreSQL Docker
+
+</details> <details> <summary><b>🐾 <a href="https://github.com/roliv091/PantherAI">PantherAI</a></b>: a campus copilot for FIU students</summary> <br>
+Flask backend connected to Gemini for search and task management
+Retrieval over a ChromaDB vector store, with a React front end
+
+Flask React Gemini ChromaDB RAG
+
+</details> <details> <summary><b>🏠 <a href="https://github.com/Eveliox/Real-Estate-Market-Analyzer">Real Estate Market Analyzer</a></b>: finds and ranks property listings</summary> <br>
+Pulls listings from multiple housing sources, standardizes them and ranks candidates
+
+Python Pandas SQL
+
+</details> <details> <summary><b>🦙 <a href="https://github.com/Eveliox/AlpacaAgents">AlpacaAgents</a></b>: paper-only options swing trading</summary> <br>
+Simulated trading system with no live-trading path
+
+Python SQLite Alpaca API Polygon API
+
+</details>
+
+More on my portfolio site.
+
+💼 Experience
+Full-Stack Engineering Intern · Caley Insurance
+
+Jun 2026 – Aug 2026 · Miami, FL
+
+Owned internal apps end to end for 50+ employees across five offices
+Replaced manual policyholder outreach with an SMS platform that tracks opt-outs
+Saved 20+ hours a month by automating license tracking and onboarding/offboarding
+
+React Node.js Supabase AWS EC2
+
+Software Engineer Intern · Miami-Dade County CITD
+
+Jan 2026 – May 2026 · Miami, FL
+
+Built observability models on Databricks with a five-person Agile team
+Developed Python prediction models and presented findings to county stakeholders
+
+Databricks Python SQL Machine Learning
+
+Project Lead & Full-Stack Engineer · INIT Build
+
+Jan 2026 – May 2026 · Miami, FL
+
+Led a team of 10 engineers through a nine-week product cycle
+IT & Audiovisual Technician · Florida International University
+
+Apr 2024 – May 2026 · Miami, FL
+
+Resolved Tier 1 and Tier 2 tickets for faculty, staff and students
+Managed accounts and device updates with Active Directory and SCCM
+
+Active Directory SCCM AV & Networking
+
+Founder · Azul Web Dev Studio
+
+Freelance
+
+Websites and custom AI agents for businesses, in English and Spanish
+📜 Certifications
+<div align="center">
+
+Show Image Show Image Show Image
+
+Show Image Show Image Show Image Show Image
+
+</div>
+📊 GitHub Activity
+<div align="center">
+
+GitHub Streak
+
+Activity Graph
+
+</div>
+🏋️ Outside the Terminal
+National champion powerlifter, Team USA
+Hackathon competitor, including ShellHacks 2026
+<div align="center">
+
+Have a role, a project or a hackathon idea? Send me a message.
+
+<img src="./assets/footer.svg" alt="Build it, ship it, keep it running." width="100%" /> </div>
