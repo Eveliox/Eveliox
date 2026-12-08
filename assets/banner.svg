@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0" stop-color="#0b1f4d"/><stop offset="0.55" stop-color="#1450b8"/><stop offset="1" stop-color="#1c9be0"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="280" rx="14"/></clipPath></defs>
+<style>
+.a{animation:s 14s linear infinite} .b{animation:s 9s linear infinite}
+@keyframes s{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}
+</style>
+<g clip-path="url(#r)"><rect width="1200" height="280" fill="url(#g)"/><path class="a" d="M0 232 Q150 204 300 232 T600 232 T900 232 T1200 232 T1500 232 T1800 232 T2100 232 T2400 232 V280 H0 Z" fill="#fff" opacity="0.1"/><path class="b" d="M0 248 Q150 270 300 248 T600 248 T900 248 T1200 248 T1500 248 T1800 248 T2100 248 T2400 248 V280 H0 Z" fill="#fff" opacity="0.14"/><text x="600" y="120" font-size="68" font-weight="700">Evelio “Eve” Gonzalez</text><text x="600" y="176" font-size="27" opacity="0.92">Full-Stack Engineering  ·  Data  ·  Cloud  ·  AI</text></g></svg>
